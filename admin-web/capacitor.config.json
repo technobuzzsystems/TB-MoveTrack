@@ -1,0 +1,9 @@
+{
+  "appId": "com.tbmovetrack.app",
+  "appName": "TB-MoveTrack",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
